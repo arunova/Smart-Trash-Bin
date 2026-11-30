@@ -137,7 +137,8 @@ designed using Autodesk Fusion 360.
 The demonstration showcases metal detection, LCD status
 indication and automatic lid operation.
 
-**[Watch Working Demonstration](Demo/working_demo.mp4)**
+[Watch / Download Working Demo](Demo/working_demo.mp4?raw=true)
+
 
 ---
 
